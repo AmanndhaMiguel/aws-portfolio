@@ -13,6 +13,8 @@ Cada projeto traz o objetivo, a arquitetura, o passo a passo, os scripts usados,
 |---|---------|--------------|-----------|
 | 01 | [Servidor web no Amazon EC2](aws-portfolio/labs/01-ec2-web-server/) | EC2, EBS, VPC, Security Groups, CloudWatch | User data, firewall, redimensionamento, proteção contra término |
 
+| 02 | [VPC e servidor web na AWS](aws-portfolio/labs/02-vpc-web-server/) | VPC, EC2, NAT Gateway, Internet Gateway, Security Groups | Segmentação, roteamento, Bash, Amazon Linux 2023 |
+
 > Novos laboratórios serão adicionados conforme avanço na formação.
 
 ---
