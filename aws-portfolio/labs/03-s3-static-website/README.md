@@ -67,12 +67,98 @@ sed -i 's/bgcolor="aquamarine"/bgcolor="gainsboro"/g; s/bgcolor="orange"/bgcolor
 
 O site foi exibido com imagens e estilos, e a atualização substituiu os fundos verde-água e laranja por cinza-claro e creme. O terminal confirmou o reenvio dos arquivos ao S3. O endpoint do laboratório é temporário.
 
+## Evidências da execução
+
+Capturas de tela do laboratório, organizadas por etapa. Dados sensíveis foram ocultados na preparação das imagens.
+
+### Conexão EC2 e PuTTY
+
+**Instância EC2 em execução**
+
+![Instância EC2 em execução](screenshots/01-ec2-instancia.png)
+
+**Dados para conexão SSH**
+
+![Dados para conexão SSH](screenshots/02-ec2-cliente-ssh.png)
+
+**Configuração do PuTTY**
+
+![Configuração do PuTTY](screenshots/03-putty-configuracao.png)
+
+### AWS CLI, criação do bucket e acesso alternativo
+
+**Configuração da AWS CLI e criação do bucket**
+
+![Configuração da AWS CLI e criação do bucket](screenshots/04-cli-configuracao-e-bucket.png)
+
+**Session Manager — alternativa de conexão**
+
+![Session Manager — alternativa de conexão](screenshots/05-session-manager-alternativo.png)
+
+### IAM e bucket S3
+
+**Associação da política IAM**
+
+![Associação da política IAM](screenshots/06-iam-politica-s3.png)
+
+**Bucket criado no S3**
+
+![Bucket criado no S3](screenshots/07-s3-bucket.png)
+
+### Permissões e ACLs
+
+**Configuração de bloqueio de acesso público**
+
+![Configuração de bloqueio de acesso público](screenshots/08-s3-bloqueio-publico.png)
+
+**Bucket antes do envio dos arquivos**
+
+![Bucket antes do envio dos arquivos](screenshots/09-s3-objetos.png)
+
+**Habilitação das ACLs**
+
+![Habilitação das ACLs](screenshots/10-s3-acls.png)
+
+**Confirmação das ACLs e propriedade do objeto**
+
+![Confirmação das ACLs e propriedade do objeto](screenshots/11-s3-confirmacao-acls.png)
+
+### Extração dos arquivos
+
+**Extração dos arquivos do site**
+
+![Extração dos arquivos do site](screenshots/12-extracao-arquivos.png)
+
+### Publicação do site
+
+**Site publicado — visual original**
+
+![Site publicado — visual original](screenshots/13-site-publicado.png)
+
+### Automação, solução de problemas e atualização
+
+**Criação e permissão de execução do script**
+
+![Criação e permissão de execução do script](screenshots/14-script-atualizacao.png)
+
+**Tentativa de edição HTML no VI — antes da correção com sed**
+
+![Tentativa de edição HTML no VI — antes da correção com sed](screenshots/15-edicao-html.png)
+
+**Execução do script e reenvio dos arquivos**
+
+![Execução do script e reenvio dos arquivos](screenshots/16-execucao-script.png)
+
+**Site atualizado — visual final**
+
+![Site atualizado — visual final](screenshots/17-site-atualizado.png)
+
 ## Segurança e aprendizados
 
 - IAM, permissões de objetos, hospedagem estática, SSH, AWS CLI e automação Bash.
 - A configuração pública e a política ampla foram usadas exclusivamente para a atividade; em produção, aplicar menor privilégio, manter ACLs desabilitadas quando possível e usar CloudFront com HTTPS e origem privada.
 - Nunca publicar credenciais, chaves SSH ou identificadores de sessão.
-- Os arquivos e imagens originais do curso não foram redistribuídos. O desafio opcional com `aws s3 sync` não foi executado/documentado.
+- Os arquivos-fonte originais do curso não foram incluídos; as capturas registram a execução e o resultado visual do laboratório. O desafio opcional com `aws s3 sync` não foi executado/documentado.
 
 ## Referências
 
