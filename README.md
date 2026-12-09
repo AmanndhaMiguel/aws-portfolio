@@ -15,6 +15,8 @@ Cada projeto traz o objetivo, a arquitetura, o passo a passo, os scripts usados,
 
 | 02 | [VPC e servidor web na AWS](aws-portfolio/labs/02-vpc-web-server/) | VPC, EC2, NAT Gateway, Internet Gateway, Security Groups | Segmentação, roteamento, Bash, Amazon Linux 2023 |
 
+| 03 | [Hospedagem de site estático no Amazon S3](aws-portfolio/labs/03-s3-static-website/) | S3, EC2, IAM | AWS CLI, ACLs, hospedagem estática, Bash |
+
 > Novos laboratórios serão adicionados conforme avanço na formação.
 
 ---
@@ -23,8 +25,8 @@ Cada projeto traz o objetivo, a arquitetura, o passo a passo, os scripts usados,
 
 - **Computação:** criação, monitoramento, redimensionamento e encerramento de instâncias EC2
 - **Rede e segurança:** VPC, grupos de segurança, princípio do menor privilégio (remoção de SSH, liberação só da porta 80)
-- **Armazenamento:** volumes Amazon EBS e expansão de disco
-- **Automação:** scripts de inicialização (user data) em Bash
+- **Armazenamento:** volumes Amazon EBS, expansão de disco e hospedagem estática no Amazon S3
+- **Automação:** scripts de inicialização (user data) em Bash e atualização de sites via AWS CLI
 - **Monitoramento:** verificações de status e métricas do Amazon CloudWatch
 - **Linux:** gerenciamento de pacotes (`yum`) e serviços (`systemctl`)
 
